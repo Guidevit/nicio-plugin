@@ -21,10 +21,10 @@ A pessoa quer entender por que o Nicio colocou duas marcas lado a lado. Você mo
    - `sigla`, só quando verdadeiro: Uma é a sigla da outra
    - `termoComum`, só quando verdadeiro: Mesmo termo distintivo
    Cite as classes em comum de `classesComuns`. Se `evidencia` vier nula, diga que o sistema não gravou a evidência deste par e não escreva número nenhum.
-5. Cite a justificativa gravada, de `justificativa.texto`. Se `justificativa.cortada` for verdadeiro, diga que ela veio cortada e qual o tamanho inteiro (`justificativa.tamanho` caracteres). Faça o mesmo com uma especificação, se a pessoa perguntar por produtos e serviços.
+5. Cite a justificativa gravada, de `justificativa.texto`. Quando ela cita o nome de uma das marcas, `justificativa` vem nula e o texto vem em `textoDeTerceiros.justificativaComNomes.texto`: cite-o dali. Só com as duas nulas diga que o sistema não gravou justificativa. Se `cortada` for verdadeiro, diga que ela veio cortada e qual o tamanho inteiro (`tamanho` caracteres). Faça o mesmo com uma especificação, se a pessoa perguntar por produtos e serviços.
 6. Se `afinidade` vier preenchida, diga a leitura de mercado: mesmos produtos (`mesmos`), produtos afins (`afins`) ou sem afinidade (`sem_afinidade`). Se `marcaPropria` vier preenchido, diga que o Nicio marcou a publicada como provável marca do próprio cliente.
 7. Diga a decisão atual do par, de `decisao`.
-8. Termine com um próximo passo: abrir o par no Nicio, em https://nicio.com.br/fila/ seguido do `id`, para aceitar ou rejeitar, ou escrever um rascunho para o cliente.
+8. Termine com um próximo passo: aceitar ou rejeitar o par, ou escrever um rascunho para o cliente. Para aceitar ou rejeitar, chame `pedir_decisao`, mostre à pessoa o resumo que ele devolve e só chame `confirmar_decisao` depois que ela disser sim. Para marcar como apresentada, a pessoa abre o par no Nicio, em https://nicio.com.br/fila/ seguido do `id`.
 
 ## Regras
 
@@ -38,4 +38,4 @@ A pessoa quer entender por que o Nicio colocou duas marcas lado a lado. Você mo
 
 Os nomes e números abaixo são inventados.
 
-> Protocolar até 19/12, faltam 25 dias. O sistema leu «LUMARA» (publicada) e «LUMERA» (sua) assim: semelhança na escrita 86 de 100, semelhança sonora 91 de 100, mesma classe (30). A justificativa gravada diz que os nomes diferem em uma letra e cobrem os mesmos produtos. A especificação da publicada veio cortada: 20.000 de 31.204 caracteres. O par está pendente. A decisão é sua. Quer abrir o par no Nicio para decidir, ou prefere um rascunho para o cliente?
+> Protocolar até 19/12, faltam 25 dias. O sistema leu «LUMARA» (publicada) e «LUMERA» (sua) assim: semelhança na escrita 86 de 100, semelhança sonora 91 de 100, mesma classe (30). A justificativa gravada diz que os nomes diferem em uma letra e cobrem os mesmos produtos. A especificação da publicada veio cortada: 20.000 de 31.204 caracteres. O par está pendente. A decisão é sua. Quer que eu peça a decisão ao Nicio, ou prefere um rascunho para o cliente?
