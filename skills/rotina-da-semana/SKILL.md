@@ -15,7 +15,7 @@ Toda terça sai uma RPI. A pessoa quer saber o que a edição trouxe e o que ain
    - linha 1: a edição coberta, de `cobertura.ultimaEdicao` e `cobertura.ultimaEdicaoEm`, e o `cobertura.aviso` como veio, se vier;
    - linha 2: o prazo mais próximo entre o primeiro de `prazos` e o primeiro de `fila`, com as duas marcas, «protocolar até DD/MM» e os dias de `prazo.diasRestantes`.
 4. Diga o que falta protocolar: quantas oposições aceitas ainda não foram apresentadas, do campo `total` da resposta de `prazos`, e as três primeiras com o protocolar até de cada uma.
-5. Diga o que a semana trouxe: os pares de `fila` cuja `edicao` é a `cobertura.ultimaEdicao`, até 5, na ordem em que vieram, com o risco escrito como crítico, alto, médio ou baixo. Some o quadro de `resumo_da_fila`: `urgente` (até 10 dias), `ate30` (até 30 dias) e `mais30` (mais de 30 dias).
+5. Diga o que a semana trouxe: os pares de `fila` cuja `edicao` é a `cobertura.ultimaEdicao`, até 5, na ordem em que vieram, com o risco escrito como crítico, alto, médio ou baixo. Some o quadro de `resumo_da_fila`, que conta as linhas de risco crítico e alto: `urgente` (até 10 dias), `ate30` (até 30 dias) e `mais30` (mais de 30 dias). Diga também quantas linhas de risco médio e baixo estão em `bloco`. Se a pessoa quiser vê-las, chame `fila` com `bloco: true`.
 6. Se `fila` devolver `teste`, diga quantos pares estão abertos e quantos bloqueados. Os bloqueados abrem com a assinatura, em https://nicio.com.br/plano.
 7. Diga uma vez que os lembretes de prazo por e-mail vêm do próprio Nicio, 15, 7 e 2 dias antes do protocolar até, com ou sem esta conversa. Quem administra o escritório pode desligá-los em Configurações.
 8. Termine oferecendo abrir o primeiro par, que é o de prazo mais próximo.
@@ -34,4 +34,4 @@ Se a pessoa pedir para receber esta rotina toda terça, comece a resposta com es
 
 Os nomes e números abaixo são inventados.
 
-> A RPI 2900, de 25/11, foi analisada para toda a carteira. O prazo mais próximo: «LUMARA» (publicada) contra «LUMERA» (sua), protocolar até 05/12, faltam 10 dias. Há 3 oposições aceitas ainda por protocolar, a primeira essa. A edição trouxe 6 pares novos, 2 deles críticos. Na fila inteira, 4 vencem em até 10 dias, 9 em até 30 e 12 depois disso. Os lembretes por e-mail do Nicio seguem chegando. Abro o par da LUMARA?
+> A RPI 2900, de 25/11, foi analisada para toda a carteira. O prazo mais próximo: «LUMARA» (publicada) contra «LUMERA» (sua), protocolar até 05/12, faltam 10 dias. Há 3 oposições aceitas ainda por protocolar, a primeira essa. A edição trouxe 6 pares novos, 2 deles críticos. Em risco crítico e alto, 4 linhas vencem em até 10 dias, 9 em até 30 e 12 depois disso. Outras 40 são de risco médio ou baixo. Os lembretes por e-mail do Nicio seguem chegando. Abro o par da LUMARA?

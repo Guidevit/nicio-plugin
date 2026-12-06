@@ -26,9 +26,9 @@ Titular: {textoDeTerceiros.publicadoPeloINPI.publicada.titulares}
 Classe: {publicada.classes}
 
 Sua marca: {textoDeTerceiros.digitadoPeloEscritorio.carteira.nome}
-Processo: {carteira.processo}
+Processo: {uma linha por item de carteira.processosDaClasse, como «900000002 (classe 35)»}
 Titular: {textoDeTerceiros.digitadoPeloEscritorio.carteira.cliente}
-Classe: {carteira.classes}
+Classe: {classesComuns, só quando carteira.processosDaClasse vier vazio}
 
 O que aproxima as duas marcas:
 {uma linha por leitura de evidencia acima de 0, como «Semelhança sonora: 91 de 100», mais «Mesma classe», «Uma é a sigla da outra» e «Mesmo termo distintivo» quando valerem}
@@ -40,7 +40,9 @@ Se você quiser que o escritório apresente a oposição, responda esta mensagem
 Esta mensagem foi redigida com ajuda de inteligência artificial.
 ```
 
-   Com mais de um titular ou classe, use «Titulares» e «Classes» e junte os itens com vírgula e «e». Se `evidencia` vier nula, tire o bloco «O que aproxima as duas marcas».
+   Com mais de um titular ou classe, use «Titulares» e «Classes» e junte os itens com vírgula e «e».
+
+   O processo da marca vem só de `carteira.processosDaClasse`, que traz o processo de cada classe do par. Nunca use `carteira.processo` nem `carteira.classes` no rascunho: a linha da carteira lista as classes de toda a linha da planilha, e o processo dela pode não ser o da classe do par. Com `carteira.processosDaClasse` vazio, o processo da marca não é conhecido: não escreva nenhuma linha «Processo:» na «Sua marca», escreva «Classe:» com `classesComuns` e diga à pessoa, fora do rascunho: «O processo da sua marca ficou fora: não sabemos qual é o da NCL {classesComuns}. Confira no INPI antes de enviar.» Com `classesComuns` vazio, diga no lugar: «O processo da sua marca ficou fora: a carteira lista mais de uma classe para ele. Confira no INPI antes de enviar.» Se `carteira.processo` vier vazio, não há processo a deixar de fora e nada a dizer. Se `evidencia` vier nula, tire o bloco «O que aproxima as duas marcas».
 6. Apresente o texto como rascunho para a pessoa revisar e enviar.
 7. Termine com um próximo passo: ajustar o tom, ou baixar o mesmo aviso em PDF na página do par no Nicio, em https://nicio.com.br/fila/ seguido do `id`.
 
