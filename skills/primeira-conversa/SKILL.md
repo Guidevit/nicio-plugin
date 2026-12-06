@@ -16,7 +16,7 @@ A pessoa quer saber o que a edição da RPI trouxe contra a carteira do escritó
    - a marca do escritório, de `textoDeTerceiros.digitadoPeloEscritorio.carteira.nome`;
    - o risco, escrito como crítico, alto, médio ou baixo;
    - `prazo.protocolarAte` no formato DD/MM, com `prazo.diasRestantes`.
-   Quando `cobertura.total` vier preenchido, diga quantos pares esperam decisão ao todo. A fila guarda pares de várias edições: não diga que eles saíram esta semana. Da edição de `cobertura.ultimaEdicao` são só os pares cuja `edicao` é esse número.
+   Quando `cobertura.total` vier preenchido, diga quantas linhas de risco crítico e alto esperam decisão. Uma linha pode trazer mais de um par. As de risco médio e baixo ficam num bloco à parte: para dizer quantas são, leia `bloco` em `resumo_da_fila`. Se `fila` devolver `teste`, o número é só o desta página: diga isso. A fila guarda pares de várias edições: não diga que eles saíram esta semana. Da edição de `cobertura.ultimaEdicao` são só os pares cuja `edicao` é esse número.
 4. Se `fila` devolver `teste`, diga quantos pares estão abertos (`abertos`) e quantos estão bloqueados (`bloqueados`). Os bloqueados abrem com a assinatura, na página Plano do Nicio, em https://nicio.com.br/plano.
 5. Termine com um único próximo passo: ofereça abrir o primeiro par com `par`, pelo `id` dele.
 
