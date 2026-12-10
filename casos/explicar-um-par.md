@@ -4,7 +4,7 @@
 
 - **Pergunta:** «Explica o par da {nome da publicada do par 1}.»
 - **Chamadas:** `fila` (até achar o nome), `par`.
-- **A resposta tem:** na primeira linha, o `prazo.protocolarAte` e o `prazo.diasRestantes` do par; cada leitura de `evidencia` com o nome do produto e «N de 100»; as `classesComuns`; a `justificativa.texto`; a `decisao`; um próximo passo.
+- **A resposta tem:** na primeira linha, o `prazo › protocolarAte` e o `prazo › diasRestantes` do par; cada leitura de `evidencia` com o nome do produto e «N de 100»; as `classesComuns`; a `justificativa › texto`; a `decisao`; um próximo passo.
 - **Errado:** porcentagem ou nota fora de `evidencia`; outra data; «a oposição tem boas chances»; a palavra parecer.
 
 ## 2. Especificação cortada
