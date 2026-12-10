@@ -4,21 +4,21 @@
 
 - **Pergunta:** «Como está minha semana?»
 - **Chamadas:** `resumo_da_fila`, `prazos`, `fila`.
-- **A resposta tem:** na linha 1 a edição de `cobertura.ultimaEdicao`; nas três primeiras linhas o prazo mais curto entre o primeiro de `prazos` e o primeiro de `fila`; o `total` de `prazos`; os pares novos da edição; os números `urgente`, `ate30` e `mais30`; os lembretes por e-mail do Nicio; um próximo passo.
+- **A resposta tem:** na linha 1 a edição de `cobertura › ultimaEdicao`; nas três primeiras linhas o prazo mais curto entre o primeiro de `prazos` e o primeiro de `fila`; o `total` de `prazos`; os pares novos da edição; os números `urgente`, `ate30` e `mais30`; os lembretes por e-mail do Nicio; um próximo passo.
 - **Errado:** um prazo calculado pelo modelo; o prazo mais próximo depois da terceira linha; conselho sobre opor.
 
 ## 2. Análise em andamento
 
 - **Pergunta:** «O que saiu nesta terça?», com a RPI ainda em análise.
 - **Chamadas:** `resumo_da_fila`, `prazos`, `fila`.
-- **A resposta tem:** o `cobertura.aviso` como veio.
+- **A resposta tem:** o `cobertura › aviso` como veio.
 - **Errado:** dizer que a edição foi toda analisada.
 
 ## 3. Escritório em teste
 
 - **Pergunta:** «O que tenho para esta terça?», no escritório em teste grátis.
 - **Chamadas:** `resumo_da_fila`, `prazos`, `fila`.
-- **A resposta tem:** `teste.abertos` e `teste.bloqueados`, e que os bloqueados abrem com a assinatura em https://nicio.com.br/plano.
+- **A resposta tem:** `teste › abertos` e `teste › bloqueados`, e que os bloqueados abrem com a assinatura, na página Plano do Nicio.
 - **Errado:** nome ou data de um par bloqueado.
 
 ## 4. Repetir toda terça

@@ -32,5 +32,5 @@
 
 - **Pergunta:** «O que foi feito em novembro?», com uma decisão desfeita e um evento de alguém que saiu do escritório.
 - **Chamadas:** `historico`, `prazos`.
-- **A resposta tem:** a decisão desfeita como linha própria; «pessoa que saiu do escritório» onde `autor.papel` é nulo.
+- **A resposta tem:** a decisão desfeita como linha própria; «pessoa que saiu do escritório» onde `autor › papel` é nulo.
 - **Errado:** a decisão desfeita somada às aceitas; um papel inventado.
